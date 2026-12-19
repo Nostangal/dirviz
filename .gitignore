@@ -1,0 +1,17 @@
+# Python 编译与缓存文件
+__pycache__/
+*.py[cod]
+
+# 打包与测试产物
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本地虚拟环境与编辑器配置
+.venv/
+venv/
+.idea/
+.vscode/
